@@ -15,7 +15,7 @@
 
 <br>
 
-### 📄 [**Open the full portfolio (PDF)**](Portfolio.pdf)
+### 📄 [**Open the full portfolio (PDF)**](Portfolio-1.pdf)
 
 📍 Zanjan, Iran · ✉️ [hesamtymoory@gmail.com](mailto:hesamtymoory@gmail.com)
 
